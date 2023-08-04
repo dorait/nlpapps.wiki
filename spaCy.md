@@ -15,21 +15,4 @@ spaCy's main features include:
 Here is an example of how to use spaCy for basic tokenization:
 
 
-`import spacy`
-
-`# Load the English language model`
-`nlp = spacy.load("en_core_web_sm")`
-
-`# Sample text`
-`text = "SpaCy is a popular library for natural language processing."`
-
-`# Process the text`
-`doc = nlp(text)`
-
-`# Print tokenized words`
-`for token in doc:`
-    `print(token.text)`
-
-
-This example demonstrates how to tokenize the given text using spaCy's pre-trained English language model.
-4 Aug, 3:37 pm
+![image](https://github.com/dorait/nlpapps/assets/50384/822ccb50-7792-48a5-a199-edac2afc6977)
