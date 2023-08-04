@@ -15,3 +15,7 @@ spaCy's main features include:
 Here is an example of how to use spaCy for basic tokenization:
 
 ![spacy_example_1](https://github.com/dorait/nlpapps/assets/50384/27b33be3-c9fc-4006-926a-d89bde97768d)
+
+In this example, we use only a subset of the features SpaCy supports. The advantage of using high level libraries is that you need to do a lot less work.
+
+Notice that we use an existing model from spaCy - en_core_web_trf
