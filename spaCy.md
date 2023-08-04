@@ -14,5 +14,4 @@ spaCy's main features include:
 
 Here is an example of how to use spaCy for basic tokenization:
 
-
-![image](https://github.com/dorait/nlpapps/assets/50384/822ccb50-7792-48a5-a199-edac2afc6977)
+![spacy_example_1](https://github.com/dorait/nlpapps/assets/50384/27b33be3-c9fc-4006-926a-d89bde97768d)
