@@ -1,4 +1,4 @@
-MicroApps for the NLP Workshop - First Draft
+MicroApps for the NLP Workshop
 
 Introduction
 
