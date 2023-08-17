@@ -22,11 +22,13 @@ We will cover  the following concepts through examples or practice problems.
 - Named entity recognition
 - Vectorization
 
-## Week-2: News Summarizer
+## Week-2: [[News Summarizer]]
 
 Get news from RSS feeds and summarize the artice. 
 
+## Week-3: [[Skill Extractor]]
 
+Given a resume or a job description, extract the skills specified. 
 
 
 
