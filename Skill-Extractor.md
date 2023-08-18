@@ -1,3 +1,8 @@
+Learning Goals
+
+- Learn term extraction 
+- Build a term database
+
 Notes:
 
 - A job description is posted by a potential employer. Not all Job Descriptions are of the same format. For this project pick one format. 
