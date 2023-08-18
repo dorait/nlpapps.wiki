@@ -22,4 +22,13 @@ Here are the other libraries used:
 3. Check the readability of the original news as well as the summary and disiplay them.
 4. Fix any bugs in the sample code
 
+## More practice problems
+- Create a progressive summary using these techniques
+With LangChain, it is not difficult to summarize text of any length. To summarize text with a LLM, there are a few strategies.  
+  
+If the whole text fits in the context window, then you can simply feed the raw data and get the result. LangChain refers to that strategy as the “stuff“ chain type. Often, the number of tokens contained in the text is larger than the LLM's maximum capacity. A typical strategy is to break down the data into multiple chunks, summarize each chunk, and summarize the concatenated summaries in a final "combine" step. LangChain refers to this strategy as “map-reduce“.  
+  
+Another strategy is to begin the summary with the first chunk and refine it little by little with each of the following chunks. LangChain refers to this as “refine“. For example here is the prompt template used by LangChain for the Refine step:
+8/16 - Must be having this stuff around in many places with many names. But this is easy. 
+
 
