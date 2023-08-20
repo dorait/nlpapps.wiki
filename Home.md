@@ -6,6 +6,7 @@ This workshop is for building NLP apps. We will be using existing libraries, too
 - [[Tools, Libraries and Models]]
 - [[Extracting Named Entities]]
 - [[News Summarization]]
+- [[Skill Extraction]]
 
 
 
