@@ -21,6 +21,8 @@ Here are the other libraries used:
 2. Try summarizer with a couple of options (we use Hugging Face Transformers library)
 3. Check the readability of the original news as well as the summary and disiplay them.
 4. Fix any bugs in the sample code
+5. Create a browser extention to create a summary of the current page.
+
 
 ## More practice problems
 - Create a progressive summary using these techniques
